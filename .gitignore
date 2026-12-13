@@ -1,0 +1,8 @@
+@"
+includes/config.php
+*.pdf
+pdf_cli_test.php
+.vscode/
+node_modules/
+Thumbs.db
+"@ | Set-Content .gitignore -Encoding asciiconfig.php
