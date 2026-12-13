@@ -193,5 +193,5 @@ Attendance tracking, email or WhatsApp result notifications, and a student self-
 
 ## 👩‍💻 Author
 
-Built by **Tabassum** as a mini project for SPPU Third Year Computer Engineering.
+Built by **Tabassum Zari** 
 Source: https://github.com/tabassumzari/Student-Grade-Tracker
