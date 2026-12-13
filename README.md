@@ -29,6 +29,7 @@ Teachers enter marks per subject and the app does the rest: grades, **SGPA and C
     <td width="50%"><img src="screenshots/ai-insights.png" alt="AI insights"><br><b>AI insights</b><br>Student group, the cheapest marks to gain for a higher SGPA, and unusual-mark detection.</td>
     <td width="50%"><img src="screenshots/csv-export.png" alt="CSV export opened in Excel"><br><b>CSV export</b><br>Marks, totals, percentage, SGPA, result and rank, ready for Excel.</td>
   </tr>
+  <tr><td colspan="2"><img src="screenshots/marksheet.png" alt="Marksheet"><br><b>Marksheet</b></td></tr>
 </table>
 
 ## ✨ Features
